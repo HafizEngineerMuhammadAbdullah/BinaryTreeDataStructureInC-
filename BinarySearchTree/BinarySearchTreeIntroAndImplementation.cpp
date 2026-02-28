@@ -19,7 +19,7 @@ struct Node {
 Node *insert(Node *root, int val) {
   // Base Case:
   if (root == nullptr) {
-    return new newNode(val);
+    return new Node(val);
   }
   // check if the value lesser than current node(root) value than
   // insert(add/push) it to it's left subtree
@@ -123,7 +123,7 @@ int main() {
   Node* root = buildBST(arr);
   inorder(root);
   cout << endl;
-  cout << search(root,0) << endl;
+  cout << boolalpha << search(root,0) << endl;
   cout << "Before Deleting : " << endl;
   inorder(root);
   cout << endl;

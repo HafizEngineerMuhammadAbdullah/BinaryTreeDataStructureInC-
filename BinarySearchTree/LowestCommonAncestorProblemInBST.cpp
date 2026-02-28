@@ -78,8 +78,8 @@ TreeNode *deleteNode(TreeNode *root, int key) {
       // firstly find the Inorder Successor which is the left most  node in
       // the right subtree
       TreeNode *IS = getInorderSuccessor(root->right);
-      root->data = IS->data;
-      root->right = deleteNode(root->right, IS->data);
+      root->data = IS->data;//overwrite the old root node value
+      root->right = deleteNode(root->right, IS->data);//delete the IS of that root node to prevent the duplicacy
     }
   }
   return root; // return the root simply from here
